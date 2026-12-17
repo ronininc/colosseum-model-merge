@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colosseum-model-merge"
+version = "0.1.0"
+description = "Offline, hash-pinned interpolation of compatible SafeTensors checkpoints"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["numpy>=1.26,<3", "safetensors>=0.5,<1"]
+
+[project.scripts]
+colosseum-model-merge = "colosseum_merge:main"
+colosseum-compare = "colosseum_compare:main"
+
+[tool.setuptools]
+py-modules = ["colosseum_merge", "colosseum_compare"]
