@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-Ronin-Individual-Free-Company-Paid
 """Hash-pinned, tensor-only convex interpolation for small checkpoints."""
 from __future__ import annotations
 

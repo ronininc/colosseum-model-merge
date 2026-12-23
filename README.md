@@ -53,7 +53,7 @@ The command reports pass counts and median timings from supplied observations on
 
 The comparison command adapts the local Colosseum's paired-receipt workflow to an offline public schema. The merger is new; the existing Studio Colosseum evaluated configurations without a verified tensor merge path. The repository includes no private Studio runner, prompts, receipts, model assets, generated model artifacts, or third-party vendored code.
 
-The original code and documentation in this repository are licensed under [Apache 2.0](LICENSE). Dependencies are separately licensed. Input and output checkpoints retain applicable model terms; this software license does not grant rights to download, merge, or distribute someone else's weights.
+The original code and documentation in this repository are source-available under [these terms](LICENSE). Individuals can use them for anything, including products they sell. Companies need a paid written licence from Ronin Inc. Version 0.1.0 was released under Apache 2.0, and copies of it stay under Apache 2.0. Dependencies are separately licensed. Input and output checkpoints retain applicable model terms; this software license does not grant rights to download, merge, or distribute someone else's weights.
 
 ## Companion tool
 

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-Ronin-Individual-Free-Company-Paid
 """Compare already-recorded matched benign evaluations without running a model."""
 import argparse
 import json
