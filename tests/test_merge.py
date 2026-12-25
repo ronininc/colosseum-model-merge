@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-Ronin-Individual-Free-Company-Paid
 import contextlib
 import io
 from pathlib import Path

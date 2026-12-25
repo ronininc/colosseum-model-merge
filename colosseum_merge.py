@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-Ronin-Individual-Free-Company-Paid
 """Hash-pinned, tensor-only convex interpolation for small checkpoints."""
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ MAX_FILE_BYTES = 256 * 1024**2
 MAX_HEADER_BYTES = 4 * 1024**2
 MAX_TENSOR_VALUES = 8 * 1024**2
 CHUNK = 1024**2
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 DIGEST = re.compile(r"[0-9a-f]{64}", re.ASCII)
 
 

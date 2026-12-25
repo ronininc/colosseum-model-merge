@@ -4,10 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "colosseum-model-merge"
-version = "0.1.0"
+version = "0.2.0"
 description = "Offline, hash-pinned interpolation of compatible SafeTensors checkpoints"
 requires-python = ">=3.10"
-license = "Apache-2.0"
+license = "LicenseRef-Ronin-Individual-Free-Company-Paid"
+license-files = ["LICENSE"]
 dependencies = ["numpy>=1.26,<3", "safetensors>=0.5,<1"]
 
 [project.scripts]
